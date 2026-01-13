@@ -1,0 +1,25 @@
+Drug response prediction (synthetic dataset)
+
+=== Logistic Regression ===
+              precision    recall  f1-score   support
+
+           0       0.88      0.90      0.89        51
+           1       0.90      0.88      0.89        49
+
+    accuracy                           0.89       100
+   macro avg       0.89      0.89      0.89       100
+weighted avg       0.89      0.89      0.89       100
+
+ROC-AUC (Logistic Regression): 0.945
+
+=== Random Forest ===
+              precision    recall  f1-score   support
+
+           0       0.84      0.92      0.88        51
+           1       0.91      0.82      0.86        49
+
+    accuracy                           0.87       100
+   macro avg       0.87      0.87      0.87       100
+weighted avg       0.87      0.87      0.87       100
+
+ROC-AUC (Random Forest): 0.935
